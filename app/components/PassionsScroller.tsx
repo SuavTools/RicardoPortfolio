@@ -8,32 +8,32 @@ type AboutMedia = { url: string; type: 'video' | 'image' | 'lottie' };
 
 // Edit these freely. Images come from the "About" folder in Vercel Blob,
 // matched to panels in filename order (01.jpg goes to the first panel, the intro).
-// `lottie` is the fallback loop in /public/lottie, shown until a Blob file exists for that panel.
-const PASSIONS = [
+// `fallback` is the loop in /public shown until a Blob file exists for that panel.
+const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia }[] = [
   {
     title: "Hi, I'm Ricardo",
-    lottie: '/lottie/01-hi.lottie',
+    fallback: { url: '/about/01-moni.mp4', type: 'video' },
     blurb:
       "A multidisciplinary graphic designer working across static, motion and digital, and immersed in the full marketing and design discipline. I'm a full-blown tinkerer, always picking up new tools.\n\nI'm a sucker for functionality and frictionless surfaces. Design should feel witty and effortless, and serve the brief. I like pretty things for the sake of pretty, but in design it either communicates and serves the mission, or it's noise.\n\nI love strategy and frameworks, and I want my work to carry a kind of effortless grace.\n\nOff the screen, I build electrical gadgets by hand. When I say I tinker, I mean it. I just love making things exist in the real world.",
   },
   {
     title: 'Key art',
-    lottie: '/lottie/02-key-art.lottie',
+    fallback: { url: '/about/02-moonbird.mp4', type: 'video' },
     blurb: 'Show art, posters and campaign layouts. Finding the one image and the right type to sell a whole show.',
   },
   {
     title: 'Motion',
-    lottie: '/lottie/03-motion.lottie',
+    fallback: { url: '/about/03-reckless.mp4', type: 'video' },
     blurb: 'End boards, promos and title cards. Making things move with timing that feels right, not just busy.',
   },
   {
     title: 'Directing',
-    lottie: '/lottie/04-directing.lottie',
+    fallback: { url: '/about/04-veil.mp4', type: 'video' },
     blurb: 'Music videos from storyboard to final cut. Shooting, editing and grading to the rhythm of the track.',
   },
   {
     title: 'Tinkering',
-    lottie: '/lottie/05-tinkering.lottie',
+    fallback: { url: '/lottie/05-tinkering.lottie', type: 'lottie' },
     blurb: 'Messing around with code and animation on the side. This site is one of those experiments.',
   },
 ];
@@ -97,7 +97,7 @@ export default function PassionsScroller({ linkTo }: { linkTo?: string }) {
   const [media, setMedia] = useState<AboutMedia[]>([]);
   const trackRef = useRef<HTMLElement | null>(null);
   const itemFor = (i: number): AboutMedia | undefined =>
-    media[i] ?? (PASSIONS[i].lottie ? { url: PASSIONS[i].lottie, type: 'lottie' } : undefined);
+    media[i] ?? PASSIONS[i].fallback;
 
   useEffect(() => {
     fetch('/api/about')
