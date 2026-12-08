@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
+import PixelVideo from './PixelVideo';
 
 type AboutMedia = { url: string; type: 'video' | 'image' | 'lottie' };
 
@@ -42,7 +43,7 @@ function PanelMedia({ item, alt, linkTo }: { item?: AboutMedia; alt: string; lin
   const media = !item ? (
     <div className="w-full h-full bg-zinc-900" />
   ) : item.type === 'video' ? (
-    <video src={item.url} autoPlay loop muted playsInline className="w-full h-full object-cover" />
+    <PixelVideo src={item.url} label={alt} />
   ) : item.type === 'lottie' ? (
     // 1080x1350 comps; "cover" crops top/bottom like object-cover on short screens
     <DotLottieReact
