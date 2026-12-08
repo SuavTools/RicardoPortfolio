@@ -3,11 +3,11 @@ import AmbientBackground from '../components/AmbientBackground';
 import BespokeNavbar from '../components/BespokeNavbar';
 import CaseStudyList from '../components/CaseStudyList';
 import AboutSection from '../components/AboutSection';
-import { DIGITAL_CASES, OTHER_WORK } from '../data/digital';
+import { DIGITAL_CASES, INTRO, OTHER_WORK, PATH, SITE_TREE } from '../data/digital';
 
 export const metadata: Metadata = {
   title: 'Ricardo Moreira — Digital design',
-  description: 'Designer who builds front-end in React and Next.js.',
+  description: 'Designer learning front-end properly. React and Next.js.',
 };
 
 export default function DigitalPage() {
@@ -18,13 +18,34 @@ export default function DigitalPage() {
 
       <section className="master pt-48 pb-28">
         <h1 className="font-sans text-5xl sm:text-7xl font-black tracking-tighter uppercase leading-[0.9]">Digital design</h1>
-        <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
-          I design and build front-end, mostly in React and Next.js. Before that, and still, key art and motion for TV.
-        </p>
+        <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">{INTRO}</p>
       </section>
 
       <section className="master pb-28">
         <CaseStudyList cases={DIGITAL_CASES} />
+      </section>
+
+      <section className="master py-24 border-t border-zinc-900 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <h2 className="lg:col-span-5 font-sans text-3xl sm:text-4xl font-black tracking-tighter uppercase">How I got here</h2>
+        <div className="lg:col-span-7 space-y-6">
+          {PATH.map((p) => (
+            <p key={p.step} className="text-zinc-400 leading-relaxed">
+              <span className="text-zinc-100 font-bold">{p.step}.</span> {p.text}
+            </p>
+          ))}
+        </div>
+      </section>
+
+      <section className="master py-24 border-t border-zinc-900 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
+        <div className="lg:col-span-5 space-y-4">
+          <h2 className="font-sans text-3xl sm:text-4xl font-black tracking-tighter uppercase">How this site is laid out</h2>
+          <p className="text-sm text-zinc-400 leading-relaxed max-w-sm">
+            Nothing fancy. Pages, components and content kept apart, so I can change the words without digging through the layout.
+          </p>
+        </div>
+        <pre className="lg:col-span-7 overflow-x-auto text-[13px] leading-relaxed text-zinc-300 font-mono bg-zinc-950/60 border border-zinc-900 p-6">
+          {SITE_TREE}
+        </pre>
       </section>
 
       <section className="master py-24 border-t border-zinc-900">
