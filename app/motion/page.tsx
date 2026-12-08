@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import AmbientBackground from '../components/AmbientBackground';
 import BespokeNavbar from '../components/BespokeNavbar';
 import PassionsScroller from '../components/PassionsScroller';
@@ -17,21 +16,11 @@ export default function MotionPage() {
       <AmbientBackground />
       <BespokeNavbar />
 
-      <section className="master min-h-[80vh] flex flex-col justify-end pb-24 pt-40">
-        <div className="font-mono text-xs uppercase tracking-wider text-zinc-600 mb-8">Motion design</div>
-        <h1 className="font-sans text-5xl sm:text-7xl lg:text-8xl font-black tracking-tighter uppercase leading-[0.88] max-w-5xl">
-          Timing that
-          <br />
-          feels right.
-        </h1>
-        <p className="mt-10 max-w-2xl text-lg sm:text-xl text-zinc-300 leading-snug">
-          End boards, promos, title cards and key art for national TV, plus music videos from storyboard to grade.
+      <section className="master pt-48 pb-16">
+        <h1 className="font-sans text-5xl sm:text-7xl font-black tracking-tighter uppercase leading-[0.9]">Motion design</h1>
+        <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
+          End boards, promos, title cards and key art for TV, plus music videos I&apos;ve directed and cut.
         </p>
-        <div className="mt-10 flex flex-wrap gap-6 font-mono text-xs uppercase tracking-wider">
-          <a href="#projects" className="link-accent">Work ↓</a>
-          <Link href="/digital" className="link-accent">Digital folio →</Link>
-          <a href="#contact" className="link-accent">Contact</a>
-        </div>
       </section>
 
       <AsymmetricPortfolio />
