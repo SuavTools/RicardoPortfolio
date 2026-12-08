@@ -34,7 +34,7 @@ const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia }[] = [
   },
   {
     title: 'Tinkering',
-    fallback: { url: '/lottie/05-tinkering.lottie', type: 'lottie' },
+    fallback: { url: '/about/05-tinkering.mp4', type: 'video' },
     blurb: 'Messing around with code and animation on the side. This site is one of those experiments.',
   },
 ];
