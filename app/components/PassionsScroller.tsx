@@ -10,7 +10,7 @@ type AboutMedia = { url: string; type: 'video' | 'image' | 'lottie' };
 // Edit these freely. Images come from the "About" folder in Vercel Blob,
 // matched to panels in filename order (01.jpg goes to the first panel, the intro).
 // `fallback` is the loop in /public shown until a Blob file exists for that panel.
-const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia }[] = [
+const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia; href?: string }[] = [
   {
     title: "Hi, I'm Ricardo",
     fallback: { url: '/about/01-moni.mp4', type: 'video' },
@@ -34,6 +34,7 @@ const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia }[] = [
   },
   {
     title: 'Tinkering',
+    href: '/digital',
     fallback: { url: '/about/05-tinkering.mp4', type: 'video' },
     blurb: 'Messing around with code and animation on the side. This site is one of those experiments.',
   },
@@ -65,6 +66,7 @@ function PanelMedia({ item, alt, linkTo }: { item?: AboutMedia; alt: string; lin
     <a
       href={linkTo}
       onClick={(e) => {
+        if (!linkTo.startsWith('#')) return; // a page link, let it navigate
         const target = document.querySelector(linkTo);
         if (!target) return;
         e.preventDefault();
@@ -241,7 +243,7 @@ export default function PassionsScroller({ linkTo }: { linkTo?: string }) {
                 <div className="master grid grid-cols-2 gap-16 lg:gap-24 items-center">
                   <PanelText index={i} title={p.title} blurb={p.blurb} />
                   <div className="aspect-[4/5] max-h-[75vh] w-full overflow-hidden">
-                    <PanelMedia item={itemFor(i)} alt={p.title} linkTo={linkTo} />
+                    <PanelMedia item={itemFor(i)} alt={p.title} linkTo={p.href ?? linkTo} />
                   </div>
                 </div>
               </div>
@@ -256,7 +258,7 @@ export default function PassionsScroller({ linkTo }: { linkTo?: string }) {
           <div key={p.title} className="space-y-8">
             <PanelText index={i} title={p.title} blurb={p.blurb} />
             <div className="aspect-[4/5] w-full overflow-hidden">
-              <PanelMedia item={itemFor(i)} alt={p.title} linkTo={linkTo} />
+              <PanelMedia item={itemFor(i)} alt={p.title} linkTo={p.href ?? linkTo} />
             </div>
           </div>
         ))}

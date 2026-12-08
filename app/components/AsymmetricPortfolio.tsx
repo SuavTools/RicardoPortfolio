@@ -2,13 +2,19 @@
 
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { useRouter } from 'next/navigation';
 import GalleryMedia from './GalleryMedia';
+
+// A row that opens its own page instead of the gallery
+const DIGITAL_ROW = { id: 'digital', title: 'Digital Design', mediaUrl: '/work/ouroo.jpg', mediaType: 'image', href: '/digital' };
 
 export default function AsymmetricPortfolio() {
   const [projects, setProjects] = useState<any[]>([]);
   const [selected, setSelected] = useState<any | null>(null);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const router = useRouter();
+  const rows = [...projects, DIGITAL_ROW];
   
   const galleryItems: { url: string; type: 'video' | 'image' }[] = selected
     ? [
@@ -84,11 +90,11 @@ export default function AsymmetricPortfolio() {
         onMouseLeave={() => setHoveredId(null)}
       >
         <div className="w-full border-t border-zinc-900">
-          {projects.map((project, idx) => (
+          {rows.map((project, idx) => (
             <div
               key={project.id}
               onMouseEnter={() => setHoveredId(project.id)}
-              onClick={() => openProject(project)}
+              onClick={() => (project.href ? router.push(project.href) : openProject(project))}
               className="group relative flex flex-col md:flex-row md:items-center justify-between py-12 border-b border-zinc-900 cursor-pointer transition-colors duration-300 hover:border-zinc-700"
             >
               <div className="flex items-baseline gap-6 md:gap-12 z-10">
@@ -118,7 +124,7 @@ export default function AsymmetricPortfolio() {
               }}
             >
               {(() => {
-                const activeProj = projects.find(p => p.id === hoveredId);
+                const activeProj = rows.find(p => p.id === hoveredId);
                 if (!activeProj || !activeProj.mediaUrl) return null;
                 return activeProj.mediaType === 'video' ? (
                   <video 
