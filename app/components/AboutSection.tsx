@@ -22,7 +22,7 @@ export default function AboutSection() {
           <div className="space-y-3 pt-6 lg:pt-0 border-t border-zinc-900/80 max-w-xs">
             
             <a 
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/ricardo-moreira-2360ba25b/"
               target="_blank" 
               rel="noopener noreferrer"
               className="block w-fit font-mono text-xs py-1 uppercase tracking-wider link-accent"

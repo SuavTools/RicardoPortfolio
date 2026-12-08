@@ -29,6 +29,20 @@ export const DIGITAL_CASES: CaseStudy[] = [
     link: { label: 'Open the live tool', href: 'https://piano-lime-mu.vercel.app' },
   },
   {
+    id: 'ouroo',
+    title: 'OUROO',
+    kicker: 'A multiplayer world built on what’s left of the internet after everyone logged off.',
+    year: '2026',
+    role: 'Concept, world design + full-stack build',
+    stack: ['Next.js', 'TypeScript', 'Canvas', 'Raycasting', 'Supabase realtime', 'Vercel'],
+    body: [
+      'Cozy dread: an isometric plaza run by a lonely AI called the Curator, a world bible behind every room and line of copy, and the Feral roaming the wild sectors.',
+      'Under the hood: realtime chat and presence, accounts and inventory, an icon editor, leaderboards, an arcade of canvas games with 1v1 duels, and a raycast 3D mode with its own level designer. Mobile renders at a fixed stage scaled to fit.',
+    ],
+    image: '/work/ouroo.jpg',
+    link: { label: 'Enter OUROO', href: 'https://ouroo.vercel.app' },
+  },
+  {
     id: 'plugin-suite',
     title: 'SUAV Instruments',
     kicker: 'Nine audio plugins, designed and coded from scratch.',
@@ -39,6 +53,7 @@ export const DIGITAL_CASES: CaseStudy[] = [
       'TINE (electric piano with a chord engine), LURCH (a drum scrambler), MULCH (loop instrument), SLAB (a 16-pad sampler mapped to hardware with MIDI learn), GRAFT (sampler plus an 8-track looper with overdub and a per-track mixer), and LIQUID, SYRUP, REHARM and SUAVIDADES.',
       'One visual system runs across all of them: a Casio-era look, big readable controls and taste over realism. They ship as real plugins I use on my own records.',
     ],
+    image: '/work/plugins.jpg',
   },
   {
     id: 'platform-bridges',
@@ -112,6 +127,8 @@ export const MICRO_TOOLS: { name: string; what: string; href?: string }[] = [
   { name: 'Stop-motion stabiliser', what: 'OpenCV page detection, crop and alignment for sketchbook animation.' },
   { name: 'Print job organiser', what: 'Builds job folders from a spreadsheet cart and keeps every version traceable.' },
   { name: 'unts', what: 'Interactive ASCII and particle landing page.', href: 'https://unts.vercel.app' },
+  { name: 'Vibe Sprinklers', what: 'After Effects panel: one-click analogue halftone, liquid glass and glitch rigs on the active comp.' },
+  { name: 'arcadia', what: 'Games hub with accounts, a terminal and leaderboards. BitBunnies and Hollow live here.' },
 ];
 
 export const TOOLKIT = [
