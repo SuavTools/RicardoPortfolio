@@ -5,9 +5,10 @@ import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const NAVIGATION_LINKS = [
-  { index: '01', title: 'Work', href: '/#projects' },
-  { index: '02', title: 'About', href: '/#about' },
-  { index: '03', title: 'Contact', href: '/#contact' },
+  { index: '01', title: 'Digital', href: '/digital' },
+  { index: '02', title: 'Motion', href: '/motion' },
+  { index: '03', title: 'About', href: '/#about' },
+  { index: '04', title: 'Contact', href: '#contact' },
 ];
 
 export default function BespokeNavbar() {
