@@ -12,7 +12,12 @@ export async function GET() {
       .sort((a, b) => a.pathname.localeCompare(b.pathname, undefined, { numeric: true }))
       .map((blob) => {
         const lower = blob.pathname.toLowerCase();
-        const type = lower.endsWith('.mp4') || lower.endsWith('.mov') ? ('video' as const) : ('image' as const);
+        const type =
+          lower.endsWith('.mp4') || lower.endsWith('.mov')
+            ? ('video' as const)
+            : lower.endsWith('.lottie') || lower.endsWith('.json')
+              ? ('lottie' as const)
+              : ('image' as const);
         return { url: blob.url, type };
       });
 
