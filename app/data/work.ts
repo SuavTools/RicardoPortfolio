@@ -112,8 +112,8 @@ export const WORK: Record<string, WorkProject> = {
     year: '2025',
     disciplines: ['Motion', 'Display', 'Social', 'In-language'],
     summary:
-      'Getting people to find podcasts in their own language. The campaign uses a stack of player cards, which I animated for the promos and then carried down to banners and in-language versions.',
-    myPart: 'Promo graphics, end board, display set and in-language versions',
+      'Getting people to find podcasts in their own language. The campaign uses a stack of player cards, so every asset needed the right podcasts for the right language group, and that changed a lot as feedback came in from stakeholders and teams across SBS. I wrote scripts to pull the podcast artwork from the SBS Audio site, then built a Figma library of player devices with every show as an instance swap. A request like \u201cswap the Vietnamese shows\u201d became a few clicks instead of a rebuild. The same system fed the animated promos, the banners and the in-language versions.',
+    myPart: 'Scripted asset pull, Figma device library for instance swaps, promo graphics, end board, display and in-language versions',
     delivered: '40 files · 4 promos · 8 ad sizes',
     media: [
       img('sbs-audio', 'hero.jpg'),
