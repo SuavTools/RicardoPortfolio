@@ -1,7 +1,7 @@
 'use client';
 
 
-export default function AboutSection() {
+export default function AboutSection({ role = 'Graphic & motion designer' }: { role?: string }) {
   return (
     <section id="contact" className="min-h-[80vh] text-zinc-50 py-32 border-t border-zinc-900 relative overflow-hidden">
 
@@ -13,8 +13,10 @@ export default function AboutSection() {
             <h3 className="font-sans text-3xl font-black tracking-tight uppercase">About</h3>
             
             <div className="pt-2 space-y-1 font-sans text-sm text-zinc-400">
-              <div>Graphic &amp; motion designer</div>
+              <div>{role}</div>
               <div>Sydney, Australia</div>
+              <div className="pt-3 text-zinc-100">Open to remote and contract roles.</div>
+              <div>Happy to work Europe or Australian hours.</div>
             </div>
           </div>
 

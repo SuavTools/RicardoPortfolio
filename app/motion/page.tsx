@@ -7,7 +7,7 @@ import AboutSection from '../components/AboutSection';
 
 export const metadata: Metadata = {
   title: 'Ricardo Moreira — Motion design',
-  description: 'Motion designer: end boards, promos, title cards, key art and music videos for national TV.',
+  description: 'Motion designer: end boards, promos and campaign graphics for SBS, plus music videos I direct and cut.',
 };
 
 export default function MotionPage() {
@@ -25,7 +25,7 @@ export default function MotionPage() {
 
       <AsymmetricPortfolio />
       <PassionsScroller linkTo="#projects" />
-      <AboutSection />
+      <AboutSection role="Motion designer" />
     </main>
   );
 }

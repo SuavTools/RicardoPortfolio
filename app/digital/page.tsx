@@ -3,11 +3,13 @@ import AmbientBackground from '../components/AmbientBackground';
 import BespokeNavbar from '../components/BespokeNavbar';
 import CaseStudyList from '../components/CaseStudyList';
 import AboutSection from '../components/AboutSection';
+import AsymmetricPortfolio from '../components/AsymmetricPortfolio';
+import { DIGITAL_ORDER } from '../data/work';
 import { DIGITAL_CASES, INTRO, PATH, SITE_TREE } from '../data/digital';
 
 export const metadata: Metadata = {
   title: 'Ricardo Moreira — Digital design',
-  description: 'Designer teaching myself front-end, mostly React.',
+  description: 'Digital designer: campaign rollouts across sizes, screens and languages in Figma, plus front-end side projects in React.',
 };
 
 export default function DigitalPage() {
@@ -18,10 +20,16 @@ export default function DigitalPage() {
 
       <section className="master pt-48 pb-28">
         <h1 className="font-sans text-5xl sm:text-7xl font-black tracking-tighter uppercase leading-[0.9]">Digital design</h1>
-        <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">{INTRO}</p>
+        <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
+          Most of my day job is campaign rollouts: taking one idea across dozens of ad sizes, screens, print and languages, usually set up as components in Figma so a change goes through everything at once.
+        </p>
       </section>
 
-      <section className="master pb-28">
+      <AsymmetricPortfolio heading="Campaign rollouts." order={DIGITAL_ORDER} showMusicVideo={false} showDigitalRow={false} />
+
+      <section className="master pt-16 pb-28 border-t border-zinc-900">
+        <h2 className="font-sans text-4xl font-black tracking-tighter sm:text-6xl uppercase">On the side.</h2>
+        <p className="mt-8 mb-24 max-w-2xl text-lg text-zinc-300 leading-snug">{INTRO}</p>
         <CaseStudyList cases={DIGITAL_CASES} />
       </section>
 
@@ -48,7 +56,7 @@ export default function DigitalPage() {
         </pre>
       </section>
 
-      <AboutSection />
+      <AboutSection role="Digital designer" />
     </main>
   );
 }
