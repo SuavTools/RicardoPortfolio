@@ -23,6 +23,9 @@ export default function DigitalPage() {
         <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
           Most of my day job is campaign rollouts: taking one idea across dozens of ad sizes, screens, print and languages, usually set up as components in Figma so a change goes through everything at once.
         </p>
+        <p className="mt-4 max-w-2xl text-lg text-zinc-400 leading-snug">
+          I&apos;m curious about what happens after a file ships, too: how it performs, why one banner beats another, and how search and the numbers should shape the next round. I want to move closer to digital product and the strategy behind it, not just push pixels.
+        </p>
       </section>
 
       <AsymmetricPortfolio heading="Campaign rollouts." order={DIGITAL_ORDER} showMusicVideo={false} showDigitalRow={false} />

@@ -3,7 +3,7 @@
 
 export const CV = {
   name: 'Ricardo Moreira',
-  role: 'Digital & motion designer',
+  role: 'Digital designer',
   location: 'Sydney, Australia',
   availability: 'Open to remote and contract roles. Happy to work Europe or Australian hours.',
   links: [
@@ -12,7 +12,7 @@ export const CV = {
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ricardo-moreira-2360ba25b/' },
   ],
   summary:
-    'Designer with three years in-house at SBS, the national multicultural broadcaster, taking campaigns across display, social, print, event and on-air. Most of the job is volume done carefully: one idea rolled out across dozens of sizes and up to seven languages, usually set up as components in Figma, plus end boards and promo graphics in After Effects. Before that, web and e-commerce design for an agency and a fashion brand. I also direct and cut music videos, and build small React projects on the side.',
+    'Designer with three years in-house at SBS, the national multicultural broadcaster, taking campaigns across display, social, print, event and on-air. Most of the job is volume done carefully: one idea rolled out across dozens of sizes and up to seven languages, usually set up as components in Figma, plus end boards and promo graphics in After Effects. Before that, web and e-commerce design for an agency and a fashion brand. I\u2019m genuinely curious about the marketing side beyond output: SEO, performance metrics, and building strategy around what the numbers say. I\u2019d like to move towards digital product, in a hybrid design and tech team where I can keep learning.',
   experience: [
     {
       title: 'Digital & Print Designer',
@@ -47,5 +47,5 @@ export const CV = {
     { group: 'Web', items: 'HTML, CSS, a working knowledge of React and Next.js, Webflow, WordPress, Shopify' },
     { group: 'Print', items: 'Large format, print-ready files, bleeds and specs for production' },
   ],
-  side: 'Directed and edited music videos; built a few personal web projects and audio plugins for fun.',
+  side: 'Directed and edited music videos; built a few personal web projects, Figma helpers and audio plugins for fun. Keen interest in SEO, performance metrics and the strategy that comes out of them.',
 };
