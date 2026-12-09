@@ -18,9 +18,9 @@ const PASSIONS: { title: string; blurb: string; fallback?: AboutMedia; href?: st
       "A multidisciplinary graphic designer working across static, motion and digital, and immersed in the full marketing and design discipline. I'm a full-blown tinkerer, always picking up new tools.\n\nI'm a sucker for functionality and frictionless surfaces. Design should feel witty and effortless, and serve the brief. I like pretty things for the sake of pretty, but in design it either communicates and serves the mission, or it's noise.\n\nI love strategy and frameworks, and I want my work to carry a kind of effortless grace.\n\nOff the screen, I build electrical gadgets by hand. When I say I tinker, I mean it. I just love making things exist in the real world.",
   },
   {
-    title: 'Key art',
+    title: 'Campaigns',
     fallback: { url: '/about/02-moonbird.mp4', type: 'video' },
-    blurb: 'Show art, posters and campaign layouts. Finding the one image and the right type to sell a whole show.',
+    blurb: 'Show art and campaign layouts, taken across every size, screen and language they need to run at.',
   },
   {
     title: 'Motion',

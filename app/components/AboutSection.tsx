@@ -32,6 +32,10 @@ export default function AboutSection({ role = 'Graphic & motion designer' }: { r
               LinkedIn
             </a>
 
+            <a href="/cv" className="block w-fit font-mono text-xs py-1 uppercase tracking-wider link-accent">
+              CV
+            </a>
+
             <a 
               href="mailto:ricardo.moreira.designs@gmail.com"
               className="block w-fit font-mono text-xs py-1 uppercase tracking-wider link-accent"
@@ -46,7 +50,7 @@ export default function AboutSection({ role = 'Graphic & motion designer' }: { r
           <p className="font-sans text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-zinc-100 leading-snug uppercase">
             Design + direction + motion + tinkering vibes. <br />
             <span className="text-zinc-400 text-lg md:text-xl block mt-4 font-normal tracking-tight normal-case leading-relaxed">
-              I’m a designer who works across everything. I like being involved in the whole process, from key art, motion, digital and print to directing music videos and messing around with code. I give anything a crack and care a lot about the craft.
+              I’m a designer who works across everything. I like being involved in the whole process, from campaign rollouts, motion, digital and print to directing music videos and messing around with code. I give anything a crack and care a lot about the craft.
             </span>
           </p>
 

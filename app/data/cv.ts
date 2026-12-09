@@ -1,0 +1,51 @@
+// CV content. The /cv page and the PDF are both made from this.
+// Add years to `when` where they're blank.
+
+export const CV = {
+  name: 'Ricardo Moreira',
+  role: 'Digital & motion designer',
+  location: 'Sydney, Australia',
+  availability: 'Open to remote and contract roles. Happy to work Europe or Australian hours.',
+  links: [
+    { label: 'ricardo.moreira.designs@gmail.com', href: 'mailto:ricardo.moreira.designs@gmail.com' },
+    { label: 'Portfolio', href: 'https://ricardo-portfolio-lyart.vercel.app' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ricardo-moreira-2360ba25b/' },
+  ],
+  summary:
+    'Designer with three years in-house at SBS, the national multicultural broadcaster, taking campaigns across display, social, print, event and on-air. Most of the job is volume done carefully: one idea rolled out across dozens of sizes and up to seven languages, usually set up as components in Figma, plus end boards and promo graphics in After Effects. Before that, web and e-commerce design for an agency and a fashion brand. I also direct and cut music videos, and build small React projects on the side.',
+  experience: [
+    {
+      title: 'Digital & Print Designer',
+      org: 'SBS Australia',
+      when: '2023 – now',
+      points: [
+        'Roll out campaign key art across paid display, social, on-platform, print, event and OOH, for shows such as Reckless, Dark Winds and Insight and cultural moments like Diwali, Lunar New Year and Ramadan.',
+        '400+ finished files across 20+ campaigns, in 56 ad and screen sizes.',
+        'In-language display sets in Chinese (simplified and traditional), Vietnamese, Korean, Arabic, Punjabi and Hindi.',
+        'Display sets built as Figma components with size and language variants, so copy changes go through every format at once.',
+        'End boards, toppers and promo graphics in After Effects for on-air, On Demand and social, in 16:9, 4:5 and 9:16, plus MOGRT templates for the promo editors.',
+        'Print production for events: stage and fabric banners, pull-ups, photobooth frames, cards and media walls.',
+      ],
+    },
+    {
+      title: 'Digital Designer',
+      org: 'Novorium (web design agency)',
+      when: '',
+      points: ['Designed websites for agency clients, from layout to handover for build.'],
+    },
+    {
+      title: 'Digital Designer',
+      org: 'Chimissimi (fashion e-commerce, Shopify)',
+      when: '',
+      points: ['Designed the online store, product imagery and campaign assets for a Shopify fashion brand.'],
+    },
+  ],
+  education: [{ title: 'Diploma of Graphic Design', org: 'Enmore Design Centre', when: '' }],
+  skills: [
+    { group: 'Design', items: 'Figma (components, variants, auto layout), Photoshop, Illustrator, InDesign, Canva' },
+    { group: 'Motion', items: 'After Effects, Premiere Pro, MOGRT templates, grading' },
+    { group: 'Web', items: 'HTML, CSS, a working knowledge of React and Next.js, Webflow, WordPress, Shopify' },
+    { group: 'Print', items: 'Large format, print-ready files, bleeds and specs for production' },
+  ],
+  side: 'Directed and edited music videos; built a few personal web projects and audio plugins for fun.',
+};

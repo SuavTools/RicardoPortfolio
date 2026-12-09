@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://ricardo-portfolio-lyart.vercel.app"),
   title: "Ricardo Moreira",
-  description: "Motion and digital designer. End boards, key art and campaign rollouts for SBS. Open to remote work.",
+  description: "Motion and digital designer. End boards, promo graphics and campaign rollouts for SBS. Open to remote work.",
 };
 
 export default function RootLayout({

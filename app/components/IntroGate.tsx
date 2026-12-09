@@ -45,7 +45,7 @@ export default function IntroGate({ onUnlock }: IntroGateProps) {
           transition={{ delay: 0.3, duration: 0.8 }}
           className="font-sans text-zinc-400 text-xs md:text-sm max-w-md font-light leading-relaxed tracking-wide mt-8"
         >
-          Designer working across key art, motion and campaigns for TV, plus the odd website.
+          Designer working across motion, digital and print for TV, plus the odd website.
         </motion.p>
 
         <motion.button

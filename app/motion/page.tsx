@@ -19,8 +19,24 @@ export default function MotionPage() {
       <section className="master pt-48 pb-16">
         <h1 className="font-sans text-5xl sm:text-7xl font-black tracking-tighter uppercase leading-[0.9]">Motion design</h1>
         <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
-          End boards, promos, title cards and key art for TV, plus music videos I&apos;ve directed and cut.
+          End boards, promo graphics and campaign rollouts for TV, plus music videos I&apos;ve directed and cut.
         </p>
+      </section>
+
+      <section className="master pb-8">
+        <video
+          src="/work/reel/reel.mp4"
+          poster="/work/reel/poster.jpg"
+          autoPlay
+          muted
+          loop
+          playsInline
+          controls
+          preload="metadata"
+          className="w-full h-auto block bg-zinc-900"
+          aria-label="Showreel"
+        />
+        <p className="mt-3 text-sm text-zinc-500">Reel, 2024–26. End boards and promo graphics for SBS, and a music video I directed.</p>
       </section>
 
       <AsymmetricPortfolio />
