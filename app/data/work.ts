@@ -162,8 +162,8 @@ export const WORK: Record<string, WorkProject> = {
     year: '2026',
     disciplines: ['Display', 'In-language', 'Print'],
     summary:
-      'One photo shoot, five languages: Simplified and Traditional Chinese, Vietnamese, Korean and English. I set the display set up in Figma with size and language variants, so a copy change went through every banner at once. Then stage and street banners for the Adelaide street party.',
-    myPart: 'Display set in Figma, in-language layouts, event print',
+      'One photo shoot, five languages: Simplified and Traditional Chinese, Vietnamese, Korean and English. I was on the shoot as a set assistant, then set the display set up in Figma with size and language variants, so a copy change went through every banner at once. Then stage and street banners for the Adelaide street party.',
+    myPart: 'Set assistant on the shoot, display set in Figma, in-language layouts, event print',
     delivered: '30 files · 12 ad sizes · 5 languages',
     media: [
       img('lny-2026', '02-formats.jpg', 'Display set across languages'),
