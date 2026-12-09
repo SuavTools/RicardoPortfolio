@@ -29,10 +29,11 @@ export default function GalleryMedia({ url, type, alt, eager = false }: Props) {
     return () => observer.disconnect();
   }, []);
 
-  const fade = `w-full h-auto block transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'}`;
+  const fade = `h-auto block transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'}`;
 
+  // Images never stretch past their real size, so small banners stay crisp
   return (
-    <div className={`w-full bg-zinc-900 ${loaded ? '' : 'aspect-video'}`}>
+    <div className={`w-full ${loaded ? '' : 'aspect-video bg-zinc-900'}`}>
       {type === 'video' ? (
         <video
           ref={videoRef}
@@ -43,7 +44,7 @@ export default function GalleryMedia({ url, type, alt, eager = false }: Props) {
           controls
           preload={eager ? 'auto' : 'metadata'}
           onLoadedData={() => setLoaded(true)}
-          className={fade}
+          className={`w-full ${fade}`}
         />
       ) : (
         // eslint-disable-next-line @next/next/no-img-element
@@ -53,7 +54,7 @@ export default function GalleryMedia({ url, type, alt, eager = false }: Props) {
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
           onLoad={() => setLoaded(true)}
-          className={fade}
+          className={`w-auto max-w-full mx-auto ${fade}`}
         />
       )}
     </div>

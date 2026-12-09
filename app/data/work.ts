@@ -62,8 +62,7 @@ export const WORK: Record<string, WorkProject> = {
       img('reckless', 'hero.jpg'),
       img('reckless', '02-formats.jpg', 'The display set, every size'),
       vid('reckless', '03-critic-sell.mp4', 'Critic sell, 30s'),
-      img('reckless', '04-portrait.jpg'),
-      img('reckless', '05-mrec.jpg'),
+      img('reckless', '04-portrait.jpg', 'Display, at actual size'),
       img('reckless', '06-photo.jpg', 'Key art photography'),
     ],
   },
@@ -120,7 +119,6 @@ export const WORK: Record<string, WorkProject> = {
       img('ramadan-eid', 'hero.jpg'),
       img('ramadan-eid', '03-formats.jpg', 'Display set'),
       img('ramadan-eid', '02.jpg'),
-      img('ramadan-eid', '04.jpg'),
       img('ramadan-eid', '05-lettering.jpg', 'Lettering'),
       img('ramadan-eid', '06-lettering.jpg'),
     ],
@@ -136,11 +134,9 @@ export const WORK: Record<string, WorkProject> = {
     myPart: 'Display set in Figma, in-language layouts, event print',
     delivered: '30 files · 12 ad sizes · 5 languages',
     media: [
-      img('lny-2026', 'hero.jpg'),
       img('lny-2026', '02-formats.jpg', 'Display set across languages'),
-      img('lny-2026', '03.jpg'),
-      img('lny-2026', '04.jpg'),
-      img('lny-2026', '05.jpg'),
+      img('lny-2026', '03.jpg', 'Chinese (simplified and traditional), Vietnamese, Korean — actual size'),
+      img('lny-2026', '05.jpg', 'Street party banner, Adelaide'),
     ],
   },
   'australia-explained': {
@@ -156,9 +152,7 @@ export const WORK: Record<string, WorkProject> = {
     media: [
       img('australia-explained', 'hero.jpg'),
       img('australia-explained', '02-formats.jpg', 'All 47, at relative scale'),
-      img('australia-explained', '03.jpg'),
-      img('australia-explained', '04.jpg'),
-      img('australia-explained', '05.jpg'),
+      img('australia-explained', '03.jpg', 'Punjabi, Arabic, Korean, Hindi — actual size'),
     ],
   },
   'language-services-review': {
@@ -174,8 +168,7 @@ export const WORK: Record<string, WorkProject> = {
     media: [
       img('language-services-review', 'hero.jpg'),
       img('language-services-review', '03-formats.jpg', 'Display and social'),
-      img('language-services-review', '02.jpg'),
-      img('language-services-review', '04.jpg'),
+      img('language-services-review', '02.jpg', '9:16 social'),
     ],
   },
   'world-cup': {
