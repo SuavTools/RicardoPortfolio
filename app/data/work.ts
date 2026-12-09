@@ -98,15 +98,20 @@ export const WORK: Record<string, WorkProject> = {
     title: 'Reckless',
     client: 'SBS & NITV',
     year: '2025–26',
-    disciplines: ['Display', 'Motion'],
+    disciplines: ['Creative development', 'Display', 'Motion'],
     summary:
-      'A crime comedy out of Fremantle. The key art came from the creative team; my job was making it work as a tall skyscraper, a wide streaming tile and a 320×50 banner, which mostly means deciding what survives at each size. The set ran in two messages (New Aussie Crime Drama and A Deadly Funny Thriller), each with date and Stream Now versions, so the media team could swap them as the campaign moved. Once the reviews came in, I did the graphics for the critic-sell promos.',
-    myPart: 'Adapting the key art across the display set, critic-sell graphics',
+      'A crime comedy out of Fremantle. I was in the creative development from the start: working through territories, scamps and title treatments with the team in FigJam, then comping key art for the “Oh shit, what now?!” territory and mocking all three territories up in context as end boards and desktop takeovers. The final key art was shot and finished by the creative team. From there I broke it into backgrounds and cut-out talent and rolled it out in Figma across the paid display set, in two messages (New Aussie Crime Drama and A Deadly Funny Thriller), each with date and Stream Now versions. Once the reviews came in, I did the graphics for the critic-sell promos.',
+    myPart: 'Creative development and key art comps, in-context mockups, artwork breakdown, the Figma display rollout, critic-sell graphics',
     delivered: '90+ files · 16 ad sizes · 2 messages × date/stream versions · 15s and 30s promos',
     media: [
       img('reckless', '02-formats.jpg', 'The display set, every size'),
       vid('reckless', '03-critic-sell.mp4', 'Critic sell, 30s'),
       img('reckless', '04-portrait.jpg', 'Display, at actual size'),
+      img('reckless', '10-dev-01-figjam.jpg', 'Development 1: creative development in FigJam'),
+      img('reckless', '11-dev-02-comps.jpg', 'Development 2: my key art comps'),
+      img('reckless', '12-dev-03-routes.jpg', 'Development 3: other routes'),
+      img('reckless', '13-dev-04-context.jpg', 'Development 4: three territories in context'),
+      img('reckless', '14-dev-05-breakdown.jpg', 'Development 5: artwork breakdown for the Figma rollout'),
     ],
   },
   'sbs-audio': {
