@@ -76,14 +76,15 @@ export const WORK: Record<string, WorkProject> = {
     year: '2024–26',
     disciplines: ['Motion'],
     summary:
-      'The last few seconds of a promo: show, where to watch, when. Each one goes out in 16:9, 4:5 and 9:16, usually in on-air, On Demand and social versions. Some I set up as Premiere templates so promo editors can change the copy themselves.',
+      'The last few seconds of a promo: show, where to watch, when. Each one goes out in 16:9, 4:5 and 9:16, in on-air, On Demand and social versions, and usually in more than one message: Stream Now or Stream Free, new season or all seasons. Some I set up as Premiere templates so promo editors can swap the copy themselves.',
     myPart: 'Building and animating end boards in After Effects to the SBS brand, versioning, and templates (MOGRTs) for the edit team',
-    delivered: '6 shows and channels · 3 aspect ratios · 10 MOGRT templates',
+    delivered: '6 shows and channels · 3 aspect ratios · message variants · 10 MOGRT templates',
     media: [
       vid('end-boards', '01-dark-winds.mp4', 'Dark Winds, new season'),
       vid('end-boards', '02-dateline.mp4', 'Dateline'),
       vid('end-boards', '07-dateline-social.mp4', 'Dateline, 9:16 social'),
       img('end-boards', '08-dateline-posters.jpg', 'Dateline portrait set'),
+      img('end-boards', '09-variants.jpg', 'Same end board, different message for each placement'),
       vid('end-boards', '03-insight.mp4', 'Insight'),
       vid('end-boards', '04-insight-on-air.mp4', 'Insight, on-air'),
       vid('end-boards', '06-france24.mp4', 'France 24 on SBS'),
@@ -96,9 +97,9 @@ export const WORK: Record<string, WorkProject> = {
     year: '2025–26',
     disciplines: ['Display', 'Motion'],
     summary:
-      'A crime comedy out of Fremantle. The key art came from the creative team; my job was making it work as a tall skyscraper, a wide streaming tile and a 320×50 banner, which mostly means deciding what survives at each size. Once the reviews came in, I did the graphics for the critic-sell promos.',
+      'A crime comedy out of Fremantle. The key art came from the creative team; my job was making it work as a tall skyscraper, a wide streaming tile and a 320×50 banner, which mostly means deciding what survives at each size. The set ran in two messages (New Aussie Crime Drama and A Deadly Funny Thriller), each with date and Stream Now versions, so the media team could swap them as the campaign moved. Once the reviews came in, I did the graphics for the critic-sell promos.',
     myPart: 'Adapting the key art across the display set, critic-sell graphics',
-    delivered: '90+ files · 16 ad sizes · 15s and 30s promos',
+    delivered: '90+ files · 16 ad sizes · 2 messages × date/stream versions · 15s and 30s promos',
     media: [
       img('reckless', '02-formats.jpg', 'The display set, every size'),
       vid('reckless', '03-critic-sell.mp4', 'Critic sell, 30s'),
@@ -110,7 +111,7 @@ export const WORK: Record<string, WorkProject> = {
     title: 'SBS Audio',
     client: 'SBS Audio',
     year: '2025',
-    disciplines: ['Motion', 'Display', 'In-language'],
+    disciplines: ['Motion', 'Display', 'Social', 'In-language'],
     summary:
       'Getting people to find podcasts in their own language. The campaign uses a stack of player cards, which I animated for the promos and then carried down to banners and in-language versions.',
     myPart: 'Promo graphics, end board, display set and in-language versions',
@@ -129,10 +130,10 @@ export const WORK: Record<string, WorkProject> = {
     title: 'Diwali',
     client: 'SBS',
     year: '2025 & 2026',
-    disciplines: ['Event', 'Print', 'Display', 'Motion'],
+    disciplines: ['Screens', 'Event', 'Print', 'Display'],
     summary:
-      'SBS’s Diwali celebrations, two years running. The artwork was supplied; I put it into a long list of very different templates and made them feel like one thing: photobooth frames for Diwali, Deepavali, Tihar and Bandi Chhor Divas, banners, colouring sheets for SBS Learn, digital screens and the online display set.',
-    myPart: 'Applying the campaign artwork across print, event, screen and display templates',
+      'SBS’s Diwali celebrations, two years running. The artwork was supplied; I put it into a long list of very different templates and made them feel like one thing: photobooth frames for Diwali, Deepavali, Tihar and Bandi Chhor Divas, banners, colouring sheets for SBS Learn, the online display set, and animated content for digital screens in landscape and portrait, built to play cleanly on venue screens.',
+    myPart: 'Applying the campaign artwork across print, event, digital screen and display templates, and animating the screen content',
     delivered: '80+ files · 20 sizes · print, screen and web',
     media: [
       img('diwali', '03-formats.jpg', 'Display set'),
@@ -224,4 +225,4 @@ export const WORK: Record<string, WorkProject> = {
 
 // Order of the work list on each page
 export const MOTION_ORDER = ['world-news', 'digital-originals', 'end-boards', 'reckless', 'sbs-audio', 'diwali', 'lny-2026', 'australia-explained', 'language-services-review', 'ramadan-eid', 'world-cup'];
-export const DIGITAL_ORDER = ['digital-originals', 'australia-explained', 'lny-2026', 'reckless', 'sbs-audio', 'diwali', 'language-services-review', 'ramadan-eid', 'world-cup'];
+export const DIGITAL_ORDER = ['digital-originals', 'reckless', 'australia-explained', 'lny-2026', 'sbs-audio', 'diwali', 'language-services-review', 'ramadan-eid', 'world-cup', 'end-boards'];

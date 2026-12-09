@@ -23,7 +23,7 @@ export default function DigitalPage() {
         <h1 className="font-sans text-5xl sm:text-7xl font-black tracking-tight uppercase leading-[0.9]">Digital design</h1>
         <p className="mt-4 font-mono text-xs uppercase tracking-widest text-zinc-500">Ricardo Moreira · 3 years in-house at SBS · Figma, motion, a bit of code</p>
         <p className="mt-8 max-w-2xl text-lg text-zinc-300 leading-snug">
-          Most of my day job is campaign rollouts: taking one idea across dozens of ad sizes, screens, print and languages, usually set up as components in Figma so a change goes through everything at once.
+          Most of my day job is campaign rollouts across display, social, digital screens and print: one idea taken through dozens of sizes, messages and languages, usually set up as components in Figma so a change goes through everything at once.
         </p>
         <p className="mt-4 max-w-2xl text-lg text-zinc-400 leading-snug">
           I&apos;m curious about what happens after a file ships, too: how it performs, why one banner beats another, and how search and the numbers should shape the next round. I want to move closer to digital product and the strategy behind it, not just push pixels.
