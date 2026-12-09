@@ -56,15 +56,14 @@ export const WORK: Record<string, WorkProject> = {
     title: 'World News',
     client: 'SBS World News, SBS On Demand',
     year: '2026',
-    disciplines: ['Motion'],
+    disciplines: ['Motion', 'Kinetic type', 'UI'],
     summary:
-      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand: a globe, a wall of channel tiles, and the WorldWatch end board. Plus the SBS World News end board for On Demand.',
-    myPart: 'Design and animation in After Effects',
-    delivered: '30s promo · end boards · on-platform thumbnail',
+      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand. Instead of mocking up the app, I pulled the real On Demand pages into Figma with a plugin that imports live websites as editable layers, so the UI on screen is the actual site, rebuilt and ready to animate. From there it was After Effects: the page and channel-tile wall moving in sync, kinetic type over the globe (The stories shaping our world), and the WorldWatch end board.',
+    myPart: 'Design and animation: UI rebuilt from the live site via Figma, kinetic type, After Effects',
+    delivered: '30s promo with end board',
     media: [
       vid('world-news', '01-worldwatch-promo.mp4', 'WorldWatch promo, 30s'),
-      vid('world-news', '04-endboard.mp4', 'SBS World News end board'),
-      img('world-news', '05-thumbnail.jpg', 'On-platform thumbnail'),
+      img('world-news', '02-keyframes.jpg', 'Key frames: globe, the live site rebuilt in Figma, channel wall, kinetic type, end board'),
     ],
   },
   'end-boards': {
