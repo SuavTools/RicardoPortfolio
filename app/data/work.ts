@@ -112,14 +112,15 @@ export const WORK: Record<string, WorkProject> = {
     year: '2025',
     disciplines: ['Figma systems', 'Motion', 'Display', 'OOH'],
     summary:
-      'Getting people to find podcasts in their own language. The campaign uses a stack of player cards, so every asset needed the right podcasts for the right language group, and that changed a lot as feedback came in from stakeholders and teams across SBS. I wrote scripts to pull the podcast artwork from the SBS Audio site, then built a Figma library of player devices with every show as an instance swap. A request like \u201cswap the Vietnamese shows\u201d became a few clicks instead of a rebuild. The same system fed the animated promos, the banners and the in-language versions, and then a big out-of-home run on trains: sets for three carriage types, each with its own mix of shows, turned around in very little time and output to the printer\u2019s specs.',
+      'Getting people to find podcasts in their own language. The campaign uses a stack of player cards, so every asset needed the right podcasts for the right language group, and that changed a lot as feedback came in from stakeholders and teams across SBS. I wrote scripts to pull the podcast artwork from the SBS Audio site, then built a Figma library of player devices with every show as an instance swap. A request like \u201cswap the Vietnamese shows\u201d became a few clicks instead of a rebuild. The same system fed the animated promos, the banners and the in-language versions, and then a big out-of-home run on trains: 16 frames across three carriage types, some as large as 14,369 \u00d7 3,031 px and 7,155 \u00d7 17,582 px, each with its own mix of shows. Because the shows were instance swaps, it turned around in very little time and went out to the printer\u2019s specs.',
     myPart: 'Scripted asset pull, Figma device library for instance swaps, promo graphics, end board, display, in-language and OOH train placements',
-    delivered: '40+ files · 4 promos · 8 ad sizes · OOH sets for 3 train types',
+    delivered: '40+ files · 4 promos · 8 ad sizes · 16 OOH train frames at full print size',
     media: [
       img('sbs-audio', 'hero.jpg'),
       img('sbs-audio', '02a-figma-device-library.jpg', 'The Figma device library: every show as an instance swap, sorted by slot'),
       vid('sbs-audio', '03-promo.mp4', 'Promo graphics, 15s'),
       img('sbs-audio', '02b-ooh-train-sets.jpg', 'OOH train placements: a set per carriage type, shows swapped per placement'),
+      img('sbs-audio', '02c-print-spec.jpg', 'Full print size in Figma: 14,369 \u00d7 3,031 px and 7,155 \u00d7 17,582 px frames'),
       img('sbs-audio', '02-formats.jpg', 'The display set'),
       img('sbs-audio', '04-in-language.jpg', 'In-language versions'),
       img('sbs-audio', '05-in-language.jpg'),
