@@ -58,7 +58,7 @@ export const WORK: Record<string, WorkProject> = {
     year: '2026',
     disciplines: ['Motion', 'Kinetic type', 'UI'],
     summary:
-      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand. Instead of mocking up the app, I pulled the real On Demand pages into Figma with a plugin that imports live websites as editable layers, so the UI on screen is the actual site, rebuilt and ready to animate. From there it was After Effects: the page and channel-tile wall moving in sync, kinetic type over the globe (The stories shaping our world), and the WorldWatch end board.',
+      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand. Instead of mocking up the app, I pulled the real On Demand pages into Figma with a plugin that imports live websites as editable layers, so the UI on screen is the actual site, rebuilt and ready to animate. From there it was After Effects: the page and channel-tile wall moving in sync, kinetic type building line by line over the globe, and the WorldWatch end board.',
     myPart: 'Design and animation: UI rebuilt from the live site via Figma, kinetic type, After Effects',
     delivered: '30s promo with end board',
     media: [
