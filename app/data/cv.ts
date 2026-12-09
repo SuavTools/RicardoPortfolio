@@ -43,7 +43,7 @@ export const CV = {
       points: ['Designed the online store, product imagery and campaign assets for a Shopify fashion brand.'],
     },
   ],
-  education: [{ title: 'Diploma of Graphic Design', org: 'Enmore Design Centre', when: '' }],
+  education: [{ title: 'Diploma of Graphic Design', org: 'Enmore Design Centre', when: '2023' }],
   skills: [
     { group: 'Design', items: 'Figma (components, variants, auto layout), Photoshop, Illustrator, InDesign, Canva' },
     { group: 'Motion', items: 'After Effects, Premiere Pro, MOGRT templates, grading' },
