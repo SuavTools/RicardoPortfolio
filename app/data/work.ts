@@ -58,12 +58,16 @@ export const WORK: Record<string, WorkProject> = {
     year: '2026',
     disciplines: ['Motion', 'Kinetic type', 'UI'],
     summary:
-      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand. Instead of mocking up the app, I pulled the real On Demand pages into Figma with a plugin that imports live websites as editable layers, so the UI on screen is the actual site, rebuilt and ready to animate. From there it was After Effects: the page and channel-tile wall moving in sync, kinetic type building line by line over the globe, and the WorldWatch end board.',
+      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand. Instead of mocking up the app, I pulled the real On Demand pages into Figma with a plugin that imports live websites as editable layers, so the UI on screen is the actual site, rebuilt and ready to animate. From there it was After Effects: the page and channel-tile wall moving in sync, kinetic type building line by line over the globe (\u201cWitness the stories shaping our world\u201d), and the WorldWatch end board.',
     myPart: 'Design and animation: UI rebuilt from the live site via Figma, kinetic type, After Effects',
     delivered: '30s promo with end board',
     media: [
       vid('world-news', '01-worldwatch-promo.mp4', 'WorldWatch promo, 30s'),
       img('world-news', '02-keyframes.jpg', 'Key frames: globe, the live site rebuilt in Figma, channel wall, kinetic type, end board'),
+      img('world-news', '03-breakdown-01-type.jpg', 'Breakdown 1: kinetic type'),
+      img('world-news', '04-breakdown-02-ui.jpg', 'Breakdown 2: the live site rebuilt in Figma, then animated'),
+      img('world-news', '05-breakdown-03-palette.jpg', 'Breakdown 3: palette'),
+      img('world-news', '06-breakdown-04-endboard.jpg', 'Breakdown 4: end board'),
     ],
   },
   'end-boards': {
