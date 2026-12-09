@@ -3,16 +3,17 @@
 
 export const CV = {
   name: 'Ricardo Moreira',
-  role: 'Digital designer',
-  location: 'Sydney, Australia',
-  availability: 'Open to remote and contract roles. Happy to work Europe or Australian hours.',
+  role: 'Digital & motion designer',
+  location: 'Sydney, Australia · Australian & EU (Portuguese) citizen',
+  availability: 'Available now for remote contract work, part-time or full-time, on Europe or Australian hours.',
   links: [
     { label: 'ricardo.moreira.designs@gmail.com', href: 'mailto:ricardo.moreira.designs@gmail.com' },
     { label: 'Portfolio', href: 'https://ricardo-portfolio-lyart.vercel.app/digital' },
+    { label: 'Reel', href: 'https://ricardo-portfolio-lyart.vercel.app/motion' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/ricardo-moreira-2360ba25b/' },
   ],
   summary:
-    'Designer with three years in-house at SBS, the national multicultural broadcaster, taking campaigns across display, social, print, event and on-air. Most of the job is volume done carefully: one idea rolled out across dozens of sizes and up to seven languages, usually set up as components in Figma, plus end boards and promo graphics in After Effects. Before that, web and e-commerce design for an agency and a fashion brand. I\u2019m genuinely curious about the marketing side beyond output: SEO, performance metrics, and building strategy around what the numbers say. I\u2019d like to move towards digital product, in a hybrid design and tech team where I can keep learning.',
+    'Digital and motion designer, three years in-house at SBS, Australia’s national multicultural broadcaster. I take campaigns from key art to every format they run in: paid display and social, EDM, digital screens, print and on-air. Fast, tidy and built to change, usually as Figma components and After Effects templates so one edit goes through every size, language and message. Keen on the performance side too: what gets clicked, and why.',
   experience: [
     {
       title: 'Digital & Print Designer',
@@ -26,7 +27,7 @@ export const CV = {
         'In-language display sets in Chinese (simplified and traditional), Vietnamese, Korean, Arabic, Punjabi and Hindi.',
         'Display sets built as Figma components with size and language variants, so copy changes go through every format at once.',
         'End boards, toppers and promo graphics in After Effects for on-air, On Demand and social, in 16:9, 4:5 and 9:16, plus MOGRT templates for the promo editors.',
-        'Print production for events: stage and fabric banners, pull-ups, photobooth frames, cards and media walls.',
+        'Print production for events: stage and fabric banners, pull-ups, photobooth frames, cards and media walls, with print-ready files to printer specs.',
       ],
     },
     {
