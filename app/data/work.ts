@@ -140,7 +140,6 @@ export const WORK: Record<string, WorkProject> = {
     media: [
       img('diwali', '03-formats.jpg', 'Display set'),
       vid('diwali', '02-endboard.mp4', 'Digital screens, 2026'),
-      img('diwali', '06-photobooth.jpg', 'Photobooth frames, 2025'),
       img('diwali', '05-colouring.jpg', 'Colouring sheet for SBS Learn'),
       vid('diwali', '07-screen-2025.mp4', 'Digital screens, 2025'),
     ],
