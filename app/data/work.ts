@@ -3,6 +3,7 @@
 //
 // Most campaign artwork (key art, photography, illustration) came from the creative
 // teams; my part was taking it across every size, language and format. The copy says so.
+// Exceptions: Digital Originals key art and the World News motion are mine end to end.
 
 export type WorkMedia = { src: string; type: 'image' | 'video'; caption?: string };
 
@@ -30,16 +31,54 @@ export const VOLUME = [
 ];
 
 export const WORK: Record<string, WorkProject> = {
+  'digital-originals': {
+    id: 'digital-originals',
+    title: 'Digital Originals',
+    client: 'SBS On Demand',
+    year: '2025',
+    disciplines: ['Key art', 'Display'],
+    summary:
+      'Key art for three SBS Digital Originals: Moni, Warm Props and Moonbird. I started with rough scamps to find a direction for each show, worked them up from the unit photography, then took the finals across landscape, portrait and square, promo blocks, and the On Demand app on phone, tablet, desktop and TV.',
+    myPart: 'Key art and title treatments from scamps to finals, plus the rollout',
+    delivered: '3 shows · landscape, portrait, square · promo blocks · in-app previews',
+    media: [
+      img('digital-originals', 'hero.jpg', 'Moni'),
+      img('digital-originals', '02-warm-props.jpg', 'Warm Props'),
+      img('digital-originals', '03-moonbird.jpg', 'Moonbird'),
+      img('digital-originals', '04-scamps.jpg', 'Scamps, before the finals'),
+      img('digital-originals', '05-formats.jpg', 'Portrait and square'),
+      img('digital-originals', '06-promo-block.jpg', 'Promo block'),
+      img('digital-originals', '07-in-app.jpg', 'Checked in the On Demand app'),
+    ],
+  },
+  'world-news': {
+    id: 'world-news',
+    title: 'World News',
+    client: 'SBS World News, SBS On Demand',
+    year: '2026',
+    disciplines: ['Motion'],
+    summary:
+      'A 30-second promo for WorldWatch, the international news channels on SBS On Demand: a globe, a wall of channel tiles, and an end board. Alongside it, animated SBS On Demand logo builds for day and night versions, and the World News end board.',
+    myPart: 'Design and animation in After Effects',
+    delivered: '30s promo · logo animations in day, night, colour and mono · end board',
+    media: [
+      vid('world-news', '01-worldwatch-promo.mp4', 'WorldWatch promo, 30s'),
+      vid('world-news', '02-logo-on.mp4', 'On Demand logo build'),
+      vid('world-news', '03-logo-day.mp4', 'Day version'),
+      vid('world-news', '04-endboard.mp4', 'SBS World News end board'),
+      img('world-news', '05-thumbnail.jpg', 'On-platform thumbnail'),
+    ],
+  },
   'end-boards': {
     id: 'end-boards',
     title: 'End boards',
-    client: 'SBS On Demand, SBS World News, Dateline, Insight',
+    client: 'SBS On Demand, Dark Winds, Dateline, Insight, France 24',
     year: '2024–26',
     disciplines: ['Motion'],
     summary:
       'The last few seconds of a promo: show, where to watch, when. Each one goes out in 16:9, 4:5 and 9:16, usually in on-air, On Demand and social versions. Some I set up as Premiere templates so promo editors can change the copy themselves.',
     myPart: 'Building and animating end boards in After Effects to the SBS brand, versioning, and templates (MOGRTs) for the edit team',
-    delivered: '7 shows and channels · 3 aspect ratios · 10 MOGRT templates',
+    delivered: '6 shows and channels · 3 aspect ratios · 10 MOGRT templates',
     media: [
       vid('end-boards', '01-dark-winds.mp4', 'Dark Winds, new season'),
       vid('end-boards', '02-dateline.mp4', 'Dateline'),
@@ -47,7 +86,6 @@ export const WORK: Record<string, WorkProject> = {
       img('end-boards', '08-dateline-posters.jpg', 'Dateline portrait set'),
       vid('end-boards', '03-insight.mp4', 'Insight'),
       vid('end-boards', '04-insight-on-air.mp4', 'Insight, on-air'),
-      vid('end-boards', '05-world-news.mp4', 'SBS World News'),
       vid('end-boards', '06-france24.mp4', 'France 24 on SBS'),
     ],
   },
@@ -185,5 +223,5 @@ export const WORK: Record<string, WorkProject> = {
 };
 
 // Order of the work list on each page
-export const MOTION_ORDER = ['end-boards', 'reckless', 'sbs-audio', 'diwali', 'lny-2026', 'australia-explained', 'language-services-review', 'ramadan-eid', 'world-cup'];
-export const DIGITAL_ORDER = ['australia-explained', 'lny-2026', 'reckless', 'sbs-audio', 'diwali', 'language-services-review', 'ramadan-eid', 'world-cup'];
+export const MOTION_ORDER = ['world-news', 'digital-originals', 'end-boards', 'reckless', 'sbs-audio', 'diwali', 'lny-2026', 'australia-explained', 'language-services-review', 'ramadan-eid', 'world-cup'];
+export const DIGITAL_ORDER = ['digital-originals', 'australia-explained', 'lny-2026', 'reckless', 'sbs-audio', 'diwali', 'language-services-review', 'ramadan-eid', 'world-cup'];
