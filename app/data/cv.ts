@@ -33,13 +33,13 @@ export const CV = {
     {
       title: 'Digital Designer',
       org: 'Novorium (web design agency)',
-      when: '',
+      when: '1 year',
       points: ['Designed websites for agency clients, from layout to handover for build.'],
     },
     {
       title: 'Digital Designer',
       org: 'Chimissimi (fashion e-commerce, Shopify)',
-      when: '',
+      when: '2 years',
       points: ['Designed the online store, product imagery and campaign assets for a Shopify fashion brand.'],
     },
   ],
