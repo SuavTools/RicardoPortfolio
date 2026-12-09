@@ -32,7 +32,7 @@ export default function IntroGate({ onUnlock }: IntroGateProps) {
           transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
           className="space-y-6"
         >
-          <h2 className="font-sans text-5xl sm:text-7xl md:text-[8rem] font-black tracking-tighter uppercase leading-[0.85] text-zinc-50">
+          <h2 className="font-sans text-5xl sm:text-7xl md:text-[8rem] font-black tracking-tight uppercase leading-[0.85] text-zinc-50">
             ricardo <br />
             <span className="text-zinc-50">moreira.</span>
           </h2>

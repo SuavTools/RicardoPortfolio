@@ -124,13 +124,13 @@ export default function AsymmetricPortfolio({
   return (
     <section id="projects" className="min-h-screen text-zinc-50 py-32 relative select-none">
       <div className="master mb-16 space-y-10">
-        <h2 className="font-sans text-4xl font-black tracking-tighter sm:text-6xl uppercase">{heading}</h2>
+        <h2 className="font-sans text-4xl font-black tracking-tight sm:text-6xl uppercase">{heading}</h2>
         {showVolume && (
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl">
             {VOLUME.map((v) => (
               <div key={v.label}>
                 <dt className="sr-only">{v.label}</dt>
-                <dd className="font-sans text-3xl sm:text-4xl font-black tracking-tighter">{v.value}</dd>
+                <dd className="font-sans text-3xl sm:text-4xl font-black tracking-tight">{v.value}</dd>
                 <dd className="text-sm text-zinc-500">{v.label}</dd>
               </div>
             ))}
@@ -151,7 +151,7 @@ export default function AsymmetricPortfolio({
                 <span className="font-mono text-xs text-zinc-600 group-hover:text-[#ff4e3e] transition-colors duration-300">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
-                <h3 className="font-sans text-2xl sm:text-4xl md:text-5xl font-black tracking-tighter text-zinc-100 uppercase">
+                <h3 className="font-sans text-2xl sm:text-4xl md:text-5xl font-black tracking-tight text-zinc-100 uppercase">
                   {project.title}
                 </h3>
               </div>
@@ -198,7 +198,7 @@ export default function AsymmetricPortfolio({
           >
             <div className="sticky top-0 z-10 bg-zinc-950/80">
               <div className="master flex items-center justify-between gap-6 py-5">
-                <h3 className="font-sans text-xl md:text-2xl font-black tracking-tighter uppercase leading-none">{selected.title}</h3>
+                <h3 className="font-sans text-xl md:text-2xl font-black tracking-tight uppercase leading-none">{selected.title}</h3>
                 <button onClick={() => setSelected(null)} className="font-sans uppercase tracking-wider text-sm link-accent">
                   Close
                 </button>

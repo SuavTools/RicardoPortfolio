@@ -84,7 +84,7 @@ function PanelText({ index, title, blurb }: { index: number; title: string; blur
   return (
     <div className="space-y-5 max-w-lg">
       <span className="font-mono text-xs text-zinc-600">0{index + 1}</span>
-      <h2 className="font-sans text-4xl sm:text-6xl md:text-7xl font-black tracking-tighter uppercase leading-[0.9] text-zinc-50">
+      <h2 className="font-sans text-4xl sm:text-6xl md:text-7xl font-black tracking-tight uppercase leading-[0.9] text-zinc-50">
         {title}
       </h2>
       {blurb.split('\n\n').map((para) => (

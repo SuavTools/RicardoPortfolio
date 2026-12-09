@@ -13,7 +13,7 @@ export default function CaseStudyList({ cases }: { cases: CaseStudy[] }) {
           </div>
 
           <div className="lg:col-span-5 lg:order-1 space-y-4">
-            <h3 className="font-sans text-3xl sm:text-4xl font-black tracking-tighter uppercase">{c.title}</h3>
+            <h3 className="font-sans text-3xl sm:text-4xl font-black tracking-tight uppercase">{c.title}</h3>
             <p className="text-zinc-100">{c.kicker}</p>
             {c.body.map((p, k) => (
               <p key={k} className="text-sm text-zinc-400 leading-relaxed">

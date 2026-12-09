@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function CvPage() {
   return (
     <main className="min-h-screen bg-white text-zinc-900 antialiased print:min-h-0">
-      <style>{`@page { size: A4; margin: 14mm 14mm; } @media print { .no-print { display: none !important; } main { zoom: 0.86; } html, body { background: #fff !important; } }`}</style>
+      <style>{`@page { size: A4; margin: 14mm 14mm; } @media print { .no-print { display: none !important; } main { zoom: 0.8; } html, body { background: #fff !important; } }`}</style>
       <div className="mx-auto max-w-3xl px-4 sm:px-8 py-12 sm:py-16 print:p-0 print:max-w-none">
         <div className="no-print mb-10 flex justify-between text-sm">
           <a href="/" className="underline underline-offset-4">Portfolio</a>
@@ -18,7 +18,7 @@ export default function CvPage() {
         </div>
 
         <header className="border-b border-zinc-200 pb-6">
-          <h1 className="font-sans text-4xl font-black tracking-tighter uppercase leading-none">{CV.name}</h1>
+          <h1 className="font-sans text-4xl font-black tracking-tight uppercase leading-none">{CV.name}</h1>
           <p className="mt-2 text-lg">{CV.role}</p>
           <p className="mt-3 text-sm text-zinc-600">
             {CV.location} · {CV.availability}
